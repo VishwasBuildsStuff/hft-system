@@ -1,0 +1,33 @@
+@media(max-width:800px){
+ body{min-width:360px}
+ .sidebar{position:relative;inset:auto;width:100%;height:auto;padding:12px 14px 8px}
+ .brand{padding:0 3px 10px}
+ .workspace,.sidebar .caption,.sidebar footer{display:none}
+ nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:3px}
+ nav button{white-space:nowrap;flex:none}
+ main{margin-left:0;padding:0 14px 32px}
+ header{height:48px}
+ .top-actions{font-size:0;gap:3px}
+ .heading{margin:18px 0 14px;flex-wrap:wrap}
+ .heading>div{flex:1 1 100%;margin-bottom:3px}
+ .heading h1{font-size:21px}
+ .editor-grid{display:flex;flex-direction:column;height:auto}
+ .files{border-right:0;border-bottom:1px solid #e4e8ee;max-height:135px;overflow:auto}
+ .files>p{display:none}
+ .files>button{width:auto;display:inline-flex;margin-right:4px}
+ .editor{height:420px;border-right:0;border-bottom:1px solid #e4e8ee}
+ .structure{min-height:320px}
+ .filters{flex-wrap:wrap}
+ .filters>div{flex-basis:100%}
+ .filters select{flex:1;min-width:110px}
+ .q-list{overflow-x:auto}
+ .q-list article{min-width:720px}
+ .dash-cards{grid-template-columns:1fr}
+ .dash-lower,.theory{grid-template-columns:1fr}
+ .paper{padding:25px 18px;min-height:0}
+ .paper-meta{grid-template-columns:1fr 1fr}
+ .paper-row{flex-wrap:wrap;gap:10px}
+ .activity-card>div{grid-template-columns:55px 1fr auto}
+ .activity-card>div small{grid-column:2}
+ .form-grid{grid-template-columns:1fr 1fr}
+}
